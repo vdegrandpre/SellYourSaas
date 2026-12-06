@@ -2917,8 +2917,8 @@ if (getDolGlobalString('SELLYOURSAAS_DASHBOARD_OFF')) {
 
 <?php
 
-$logoval = getDolGlobalString('SELLYOURSAAS_LOGO_MINI');
-$logoblackval = getDolGlobalString('SELLYOURSAAS_LOGO_MINI_BLACK');
+$logoval = "logo-2022-dolibarr-partenaire_small.png";
+$logoblackval = "logo-2022-dolibarr-partenaire_small.png";
 if (is_object($mythirdpartyaccount) && $mythirdpartyaccount->array_options['options_domain_registration_page']) {
 	$domainforkey = strtoupper($mythirdpartyaccount->array_options['options_domain_registration_page']);
 	$domainforkey = preg_replace('/\./', '_', $domainforkey);

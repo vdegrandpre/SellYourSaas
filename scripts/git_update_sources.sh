@@ -6,7 +6,7 @@
 # /pathto/git_update_sources.sh documentdir/sellyoursaas/git all > /pathto/git_update_sources.log 2>&
 #---------------------------------------------------------
 
-source /etc/lsb-release
+source /etc/os-release
 
 export RED='\033[0;31m'
 export GREEN='\033[0;32m'

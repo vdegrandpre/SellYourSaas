@@ -453,7 +453,7 @@ if ($forgetpasslink || $helpcenterlink) {
 	echo $langs->trans('PasswordForgotten');
 	echo '</a>';
 	echo ' - ';
-	echo '<a class="alogin" href="register.php">';
+	echo '<a class="alogin" href="register.php?plan=BASE&country=QU">';
 	echo $langs->trans('NoAccount');
 	echo '</a>';
 	echo '</div>';
