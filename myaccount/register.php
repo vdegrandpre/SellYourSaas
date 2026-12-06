@@ -854,7 +854,6 @@ if ($reshook == 0) {
 				print $form->select_country($countryuser, 'country', 'optionsValue="name"'.$disabled, 0, ($conf->dol_optimize_smallscreen ? 'minwidth200' : 'minwidth300'), 'code2', 1, 1); ?>
 				</div>
 			</div>
-
 				<?php
 			}
 			?>
