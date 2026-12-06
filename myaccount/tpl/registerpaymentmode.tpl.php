@@ -488,7 +488,7 @@ if (getDolGlobalString('STRIPE_USE_NEW_CHECKOUT')) {
 								<?php if (! empty($mythirdpartyaccount->phone)) { ?>, phone: '<?php echo dol_escape_js($mythirdpartyaccount->phone); ?>'<?php } ?>
 								<?php if (is_object($mythirdpartyaccount)) { ?>, address: {
 									city: '<?php echo dol_escape_js($mythirdpartyaccount->town); ?>',
-									country: '<?php echo dol_escape_js($mythirdpartyaccount->country_code); ?>',
+									country: '<?php echo dol_escape_js($mythirdpartyaccount->country_code=='QU'?'CA':$mythirdpartyaccount->country_code); ?>',
 									line1: '<?php echo dol_escape_js($mythirdpartyaccount->address); ?>',
 									postal_code: '<?php echo dol_escape_js($mythirdpartyaccount->zip); ?>'}<?php } ?>
 							}

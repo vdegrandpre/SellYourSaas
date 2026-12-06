@@ -5,7 +5,7 @@ description: Process the open bug reports (issues labeled "Bug") of the reposito
 
 # Skill: Process the issues of this repository one by one (AI agent loop)
 
-Repository: the GitHub repository of the remote `origin` (`DoliCloud/SellYourSaas`). Development branch: `master`.
+Repository: the GitHub repository of the remote `origin` (`vdegrandpre/SellYourSaas`). Development branch: `master`.
 Stable branches, if any, are named `x.y` (none currently, check with `git branch -r`).
 This skill uses the `gh` CLI, and `skill-doli-code-review` when a fix is coded.
 
