@@ -525,7 +525,7 @@ function getRootUrlForAccount($object)
 	// If $object is a contract, we take ref_customer
 	if ($newobject && get_class($newobject) == 'Contrat') {
 		include_once DOL_DOCUMENT_ROOT.'/core/lib/geturl.lib.php';
-		$ret = 'https://myaccount.'.getDomainFromURL($newobject->ref_customer, 1);
+		$ret = 'https://acces.'.getDomainFromURL($newobject->ref_customer, 1);
 	}
 
 	// If $object is a product, we take package
@@ -546,7 +546,7 @@ function getRootUrlForAccount($object)
 			foreach ($tmparray as $key => $val) {
 				if ($val) {
 					include_once DOL_DOCUMENT_ROOT.'/core/lib/geturl.lib.php';
-					$ret = 'https://myaccount.'.getDomainFromURL($val, 1);
+					$ret = 'https://acces.'.getDomainFromURL($val, 1);
 					break;
 				}
 			}
